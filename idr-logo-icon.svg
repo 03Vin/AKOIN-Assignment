@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9A00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#111111;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a2a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer square background (black) -->
+  <rect x="4" y="4" width="92" height="92" rx="14" ry="14" fill="url(#darkGrad)"/>
+
+  <!-- Cube top face -->
+  <polygon points="50,14 80,30 50,46 20,30" fill="url(#orangeGrad)"/>
+
+  <!-- Cube left face -->
+  <polygon points="20,30 50,46 50,78 20,62" fill="#CC5500"/>
+
+  <!-- Cube right face -->
+  <polygon points="80,30 50,46 50,78 80,62" fill="#FF8C00"/>
+
+  <!-- Edge lines for structure/precision feel -->
+  <polygon points="50,14 80,30 50,46 20,30" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+  <line x1="50" y1="46" x2="50" y2="78" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+  <line x1="20" y1="30" x2="20" y2="62" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+  <line x1="80" y1="30" x2="80" y2="62" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+  <line x1="20" y1="62" x2="50" y2="78" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+  <line x1="80" y1="62" x2="50" y2="78" stroke="#ffffff" stroke-width="0.8" opacity="0.3"/>
+
+  <!-- Small alert/risk indicator triangle on top-right corner -->
+  <polygon points="72,8 84,8 78,18" fill="#FF6B00" stroke="#FF9A00" stroke-width="1"/>
+  <text x="78" y="16" text-anchor="middle" font-size="6" fill="#ffffff" font-family="Arial" font-weight="bold">!</text>
+</svg>
